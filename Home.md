@@ -1,4 +1,7 @@
-Welcome to the AzureDocker wiki!
+# Welcome to the AzureDocker wiki!
+
+## Note 2018-06-03
+Changes that were introduced in the last months make the ARM templates in this repository not valid anymore. Container Settings option is missing from the portal when using these arm templates. As alternative solution, applications using containers from Docker Hub can be deployed using Azure CLI, like described below.
 
 ## Deployment using Azure CLI
 
